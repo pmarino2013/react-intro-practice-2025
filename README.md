@@ -1,18 +1,15 @@
-# React + Vite
+## Clase 03/11 web17
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+- En la lista de productos usar un condicional para cambiarle el color a los que tienen un precio mayor que 1000
 
-Currently, two official plugins are available:
+- Eventos del botón: usar el botón que ya está para agregar un alert
+- Props: explicar que son y mandar un prop al botón para personalizar el mensaje.
+- Crear ButtonPropsApp para mostrar como se puede usar un solo componente y mandarle props como title y action para que el botón sea el mismo pero haga cosas distintas. Mandar desde el componente App a cada botón la función y su título.
+- Crear un archivo db.js con un array de usuarios. Usar ese array para crear un componente nuevo llamado ListCardsProfile que reciba los datos y cree una lista usando el componente CardProfile modificado.
+- Agregar el evento clic a las tarjetas para disparar un alert con el email.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
-
-Note: This will impact Vite dev & build performances.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Explicar que es un estado.
+- Crear el componente contador.
+- Usar estados para mostrar u ocultar la lista de perfiles
+- Agregar corazones a las cards y crear un estado para dar like
+- Modificar el array agregando la propiedad like y usando estado para modificar su valor.
